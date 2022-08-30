@@ -11,3 +11,6 @@
 
 ## Create Transaction Page
 ![image](https://user-images.githubusercontent.com/103155560/187371914-81c35b17-63b9-4864-b1c5-5425571e59d3.png)
+
+## Comment Page
+![Screen Shot 2022-08-30 at 9 15 51 AM](https://user-images.githubusercontent.com/103155560/187488687-1d84725e-438b-4619-bb24-40fed436c0ea.png)
