@@ -50,7 +50,7 @@
 ### Viewing all Transactions
 
 * As a logged in user, I want to be able to view all the transactions I've made.
-  * When I'm on the `/account` page:
+  * When I'm on the `/u/<currentusername>` page:
     * I can view all the transaction history 
   * When I'm on the `/incomplete` page:
     * I can view all the pending transaction  
@@ -58,7 +58,7 @@
 ### Viewing Other User Public Transactions
 
 * As a logged in user, I want to be able to view other's public transactions and the transactions involved you.
-  * When I'm on the `/otherusername` page:
+  * When I'm on the `/u/<otherusername>` page:
     * I can view all the other's public transactions and transactions between you.
 
 
