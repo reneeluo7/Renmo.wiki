@@ -1,1 +1,1 @@
-Welcome to the Easy-Poll wiki!
+Welcome to the Renmo wiki!
