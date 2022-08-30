@@ -103,7 +103,7 @@
   * When I'm on the `/transaction/:id` page: 
     * I can click "delete" to delete the comment. 
 
-## Likes (Bonus)
+## Likes 
 ### Viewing Likes
 
 * As a logged in user, I want to be able to view all the how many likes of all transactions.
