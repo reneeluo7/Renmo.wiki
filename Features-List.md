@@ -28,7 +28,7 @@
   * Logged in use can search other users by username
 
 
-Future 
+### Features to be done in the future 
 ### Likes
   * Logged in users can view how many likes on transactions
   * Logged in user can like a transaction
