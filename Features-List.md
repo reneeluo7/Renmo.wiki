@@ -24,6 +24,9 @@
   * Logged in user can edit their comments on a transaction
   * Logged in user can delete their comments on a transaction
 
+### Search
+  * Logged in use can search other users by username
+
 
 
 
