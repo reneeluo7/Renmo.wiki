@@ -79,30 +79,50 @@
 ### Create Comments
 
 * As a logged in user, I want to be able to create comments on all transactions.
-  * When I'm on the `/transaction/id` page:
+  * When I'm on the `/transaction/:id` page:
     * I can add comments on all my transactions. 
-  * When I'm on the `/transaction/id` page:
+  * When I'm on the `/transaction/:id` page:
     * I can add comments on all other user's public transactions.    
 
 ### Viewing all Comments
 
 * As a logged in user, I want to be able to view all the comments on my transactions and other user's transactions.
-  * When I'm on the `/transaction/id` page:
+  * When I'm on the `/transaction/:id` page:
     * I can view all the comments on this transaction 
 
 
 ### Updating a comment
 
 * As a logged in user, I want to be able to edit all comments written by me. 
-  * When I'm on the `/transaction/id` page: 
+  * When I'm on the `/transaction/:id` page: 
     * I can click "Edit" to change the content of the comment.  
 
 ### Deleting Comments
 
 * As a logged in user, I want to be able to delete all comments written by me. 
-  * When I'm on the `/transaction/id` page: 
-    * I can click "delete" to deletethe comment.  
+  * When I'm on the `/transaction/:id` page: 
+    * I can click "delete" to delete the comment. 
 
+## Likes (Bonus)
+### Viewing Likes
+
+* As a logged in user, I want to be able to view all the how many likes of all transactions.
+  * When I'm on the `/account` page:
+    * I can view all the likes of my transactions.
+  * When I'm on the `/transaction/:id` page:
+    * I can view a specify transaction's likes  
+
+### Updating Like
+
+* As a logged in user, I want to be able to add like to a transactions. 
+  * When I'm on the `/transaction/:id` page: 
+    * I can click "Heart" to like a transaction.  
+
+### Deleting Like
+
+* As a logged in user, I want to be able to unlike a transaction that I previously liked. 
+  * When I'm on the `/transaction/:id` page: 
+    * I can click "Heart" to unlike the transaction. 
   
 
 
