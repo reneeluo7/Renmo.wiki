@@ -40,31 +40,70 @@
 
 ## Transactions
 
-### Create Transactions
+### Creating Transactions
 
 * As a logged in user, I want to be able to initiate a new transaction.
   * When I'm on the `/pay` page:
     * I can initiate a pay transaction or request transaction to another user by searching their names
       * I can also set the transaction to be public or private.
 
-### View all Transactions
+### Viewing all Transactions
 
 * As a logged in user, I want to be able to view all the transactions I've made.
   * When I'm on the `/account` page:
     * I can view all the transaction history 
-      
+  * When I'm on the `/incomplete` page:
+    * I can view all the pending transaction  
+
+### Viewing Other User Public Transactions
+
+* As a logged in user, I want to be able to view other's public transactions and the transactions involved you.
+  * When I'm on the `/otherusername` page:
+    * I can view all the other's public transactions and transactions between you.
 
 
-### Updating a Poll
+### Updating a request transaction 
 
-* As a logged in user, I want to be able to edit my Poll by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my request transaction when it is still pending. 
+  * When I'm on the `/incomplete` page:
+    * I can click "Edit" to change the amount or the note of the request.  
 
-### Deleting FauxTweets
+### Deleting Transactions
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to cancel my request transaction when it is still pending. 
+  * When I'm on the `/incomplete` page:
+    * I can click "Cancel" to cancel the request.  
+
+## Comments
+
+### Create Comments
+
+* As a logged in user, I want to be able to create comments on all transactions.
+  * When I'm on the `/transaction/id` page:
+    * I can add comments on all my transactions. 
+  * When I'm on the `/transaction/id` page:
+    * I can add comments on all other user's public transactions.    
+
+### Viewing all Comments
+
+* As a logged in user, I want to be able to view all the comments on my transactions and other user's transactions.
+  * When I'm on the `/transaction/id` page:
+    * I can view all the comments on this transaction 
+
+
+### Updating a comment
+
+* As a logged in user, I want to be able to edit all comments written by me. 
+  * When I'm on the `/transaction/id` page: 
+    * I can click "Edit" to change the content of the comment.  
+
+### Deleting Comments
+
+* As a logged in user, I want to be able to delete all comments written by me. 
+  * When I'm on the `/transaction/id` page: 
+    * I can click "delete" to deletethe comment.  
+
+  
+
+
+
