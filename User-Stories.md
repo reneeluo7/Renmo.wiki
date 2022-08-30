@@ -102,12 +102,12 @@
 * As a logged in user, I want to be able to delete all comments written by me. 
   * When I'm on the `/transaction/:id` page: 
     * I can click "delete" to delete the comment. 
-
+## Features to be done in the future
 ## Likes 
 ### Viewing Likes
 
 * As a logged in user, I want to be able to view all the how many likes of all transactions.
-  * When I'm on the `/account` page:
+  * When I'm on the `/u/<currentusername>` page:
     * I can view all the likes of my transactions.
   * When I'm on the `/transaction/:id` page:
     * I can view a specify transaction's likes  
@@ -123,6 +123,46 @@
 * As a logged in user, I want to be able to unlike a transaction that I previously liked. 
   * When I'm on the `/transaction/:id` page: 
     * I can click "Heart" to unlike the transaction. 
+
+## Friends
+### Viewing Friends
+
+* As a logged in user, I want to be able to view the friends list and their public transaction activities.
+  * When I'm on the `/u/<currentusername>` page:
+    * I can view my friends' public transaction activities.
+  * When I'm on the `/friends` page:
+    * I can view my friends list.
+
+### Updating Friends List
+* As a logged in user, I want to be able to add friends. 
+  * When I'm on the `/search` page: 
+    * I can type the letters of username to find the users and click the user to go to the user's profile page to request add friend.
+
+### Remove Friends 
+* As a logged in user, I want to be able to remove friends. 
+  * When I'm on the `/friends` page: 
+    * I can remove a user from my friends list.
+
+## Funds
+### Viewing Funds
+
+* As a logged in user, I want to be able to view my account balance.
+  * When I'm on the `/u/<currentusername>` page:
+    * I can view my balance.
+ 
+
+### ADD Funds 
+* As a logged in user, I want to be able to add funds. 
+  * When I'm on the `/funds` page: 
+    * I can add balance to my account from bank account or card.
+
+### Withdrawal Funds
+* As a logged in user, I want to be able to withdrawal funds. 
+  * When I'm on the `/cashout` page: 
+    * I can transfer out my balance to back account or card.
+
+ 
+
   
 
 
