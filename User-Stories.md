@@ -78,7 +78,7 @@
 
 ### Create Comments
 
-* As a logged in user, I want to be able to create comments on all transactions.
+* As a logged in user, I want to be able to create comments on all completed transactions.
   * When I'm on the `/transaction/:id` page:
     * I can add comments on all my transactions. 
   * When I'm on the `/transaction/:id` page:
