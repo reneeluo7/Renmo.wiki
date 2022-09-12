@@ -5,7 +5,7 @@
   * Users can use a demo login to try the site.
   * Users can't use features without logging in.
   * Logged in users are directed to their account page.
-  * Logged out users are directed to a splash page.
+  * Logged out users are directed to login page.
 
 
  ### Transactions
