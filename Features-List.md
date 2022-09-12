@@ -15,6 +15,8 @@
   * Logged in user can request other user to pay
   * Logged in user can edit a pending request transaction
   * Logged in user can delete a pending request transaction
+  * Logged in user can pay a pending transaction requested by others
+  * Logged in user can decline a pending transaction requested by others
 
 
 ### Comments
@@ -25,7 +27,7 @@
   * Logged in user can delete their comments on a transaction
 
 ### Search
-  * Logged in use can search other users by username
+  * Logged in use can search other users by username or names
 
 
 
